@@ -1,0 +1,25 @@
+# Nombre del estudiante: Jorge Enrique Cruz Rozo
+# Codigo: 213022
+# Fundamentos de programacion fase 5 Problema 3
+#Codigo fuente: autoria propia
+#
+def calcular_pedido(stock_actual, stock_minimo):
+    if stock_actual < stock_minimo:
+        return stock_minimo - stock_actual
+    else:
+        return 0
+
+
+inventario = [
+    [101, "Arena", 15, 30],
+    [102, "Cemento", 40, 25],
+    [103, "Ladrillos", 5, 20],
+    [104, "Varillas", 50, 40],
+    [105, "Pintura", 8, 15],
+]
+
+print("--- REPORTE DE REABASTECIMIENTO ---")
+for articulo in inventario:
+    codigo, nombre, actual, minimo = articulo
+    cantidad = calcular_pedido(actual, minimo)
+    print(f"{nombre} - Cantidad a pedir: {cantidad}")
